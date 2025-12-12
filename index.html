@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ExamEase Mini</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>ExamEase – Mini Study Planner</h1>
+
+  <!-- Add Subject -->
+  <div class="box">
+    <h2>Add Subject</h2>
+    <input id="subName" placeholder="Subject name">
+    <input id="subExam" type="date">
+    <button onclick="addSubject()">Add</button>
+  </div>
+
+  <!-- Add Session -->
+  <div class="box">
+    <h2>Add Study Session</h2>
+    <select id="subjectSelect"></select>
+    <input id="sessionTime" type="datetime-local">
+    <button onclick="addSession()">Add Session</button>
+  </div>
+
+  <!-- Subjects -->
+  <div class="box">
+    <h2>Subjects</h2>
+    <ul id="subjectList"></ul>
+  </div>
+
+  <!-- Sessions -->
+  <div class="box">
+    <h2>Sessions</h2>
+    <ul id="sessionList"></ul>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
